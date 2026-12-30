@@ -34,7 +34,6 @@ class User(Base):
   id = Column(Integer, primary_key=True, index=True)
   sub = Column(String, index=True)  # Unique Google ID
   email = Column(String, unique=True, nullable=False)
-  email_verified = Column(Boolean, default=False)
   name = Column(String)
 
   # Onboarding & Role fields
